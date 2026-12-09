@@ -1,0 +1,31 @@
+count = 0
+positive_sum = 0
+negative_count = 0
+max_val = None
+total_sum = 0
+
+while True:
+    num = int(input())
+    if num == 0:
+        break
+        
+    count += 1
+    total_sum += num
+    
+    if num > 0:
+        positive_sum += num
+    elif num < 0:
+        negative_count += 1
+        
+    if max_val is None or num > max_val:
+        max_val = num
+
+if count == 0:
+    print("Чисел до нуля не было.")
+else:
+    average = total_sum / count
+    print(f"Количество чисел: {count}")
+    print(f"Сумма положительных: {positive_sum}")
+    print(f"Количество отрицательных: {negative_count}")
+    print(f"Максимальное значение: {max_val}")
+    print(f"Среднее арифметическое: {average:.2f}") 
