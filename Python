@@ -28,4 +28,4 @@ else:
     print(f"Сумма положительных: {positive_sum}")
     print(f"Количество отрицательных: {negative_count}")
     print(f"Максимальное значение: {max_val}")
-    print(f"Среднее арифметическое: {average:.2f}") 
+    print(f"Среднее арифметическое: {average:.2f}")
